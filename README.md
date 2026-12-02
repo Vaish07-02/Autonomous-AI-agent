@@ -132,7 +132,3 @@ The tests cover the calculator and the simulated weather timeout, and run offlin
 - Invalid JSON from the LLM is not recovered: the run stops and the error is logged.
 - Network errors and timeouts when calling Gemini are not retried; only 503 and 429 responses are.
 - Free-tier Gemini models can be busy; the retry logic reduces but doesn't remove this.
-
-## AI assistance
-
-I used an AI assistant (Claude) while building this project: it explained concepts, suggested the structure, provided example code for parts of the project, and helped debug errors. I typed, ran, tested and adapted the code, and I wrote the prompts and chose the design. I did not copy code from public repositories.
